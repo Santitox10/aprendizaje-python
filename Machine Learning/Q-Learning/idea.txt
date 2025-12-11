@@ -1,0 +1,9 @@
+Q - Learning
+
+Es un tipo de algoritmo de aprendizaje por refuerzo que le permite a un agente imaginario aprender a tomar decisiones optimas y 
+un objetivo dentro de un entorno.
+
+El valor Q(s,a) está dado por la suma entre el valor Q(s,a) actual y la tasa de aprendizaje, a la suma de la recompensa obtenida por 
+realizar el paso y el indice de valoración multiplicando gamma multiplicado por el factor de descuento Q(s1,a1) menos Q(s,a)
+
+ 

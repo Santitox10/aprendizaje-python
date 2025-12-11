@@ -23,5 +23,5 @@ listener.start()
 
 while True:
     if clicking:
-        time.sleep(0.00005)
+        time.sleep(0.0001)
         mouse_controller.click(mouse.Button.left, 1)
